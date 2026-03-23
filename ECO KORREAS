@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECO KORREAS - Vaselinas Naturales</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f8f4;
+      color: #2e3d2f;
+    }
+
+    header {
+      background-color: #3a7d44;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #2e5e34;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background-color: #3a7d44;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    button {
+      background-color: #3a7d44;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2e5e34;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ECO KORREAS</h1>
+  <p>Vaselinas naturales y artesanales</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#productos">Productos</a>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio" class="hero">
+  <h2>Bienvenido a ECO KORREAS</h2>
+  <p>Cuidamos tu piel con ingredientes 100% naturales, elaborados de forma artesanal.</p>
+</section>
+
+<section id="productos">
+  <h2>Nuestros Productos</h2>
+  <div class="productos">
+    <div class="card">
+      <h3>Vaselina de Lavanda</h3>
+      <p>Relajante y perfecta para piel sensible.</p>
+      <a href="mailto:ecokorreas@gmail.com"><button>Comprar</button></a>
+    </div>
+    <div class="card">
+      <h3>Vaselina de Vainilla</h3>
+      <p>Suave aroma dulce y perfecta para hidratar y relajar la piel.</p>
+      <a href="mailto:ecokorreas@gmail.com"><button>Comprar</button></a>
+    </div>
+    <div class="card">
+      <h3>Vaselina de Naranja</h3>
+      <p>Refrescante y revitalizante, con un aroma cítrico natural.</p>
+      <a href="mailto:ecokorreas@gmail.com"><button>Comprar</button></a>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros">
+  <h2>Sobre Nosotros</h2>
+  <p>En ECO KORREAS creemos en la cosmética natural, sostenible y libre de químicos. Todos nuestros productos son elaborados a mano con ingredientes de origen ecológico.</p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Email: ecokorreas@gmail.com</p>
+  <p>Teléfono: +34 600 000 000</p>
+</section>
+
+<footer>
+  <p>© 2026 ECO KORREAS - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
